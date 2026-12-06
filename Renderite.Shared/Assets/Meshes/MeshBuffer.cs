@@ -301,7 +301,7 @@ namespace Renderite.Shared
             return maxCount;
         }
 
-        public override string ToString() => $"MeshBuffer. Verts: {VertexCount}, IndicieCount: {IndexCount} (Format: {IndexBufferFormat}), SubmeshCount: {SubmeshCount}, " +
+        public override string ToString() => $"MeshBuffer. Verts: {VertexCount}, IndexCount: {IndexCount} (Format: {IndexBufferFormat}), SubmeshCount: {SubmeshCount}, " +
             $"Bones: {BoneCount}\nVertexLayout: {string.Join("\n", VertexAttributes?.Select(a => "- " + a) ?? Array.Empty<string>() )}\n" +
             $"SubmeshLayout: {string.Join("\n", Submeshes?.Select(s => "- " + s) ?? Array.Empty<string>())}";
     }

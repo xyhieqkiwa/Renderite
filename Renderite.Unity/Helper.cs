@@ -470,7 +470,7 @@ namespace Renderite.Unity
                     return Renderite.Shared.TextureFormat.RGBAFloat;
 
                 default:
-                    throw new NotSupportedException("Unsupposted Unity GraphicsFormat: " + format);
+                    throw new NotSupportedException("Unsupported Unity GraphicsFormat: " + format);
             }
         }
 
@@ -497,7 +497,7 @@ namespace Renderite.Unity
                     return ColorProfile.sRGB;
 
                 default:
-                    throw new NotSupportedException("Unsupposted Unity GraphicsFormat: " + format);
+                    throw new NotSupportedException("Unsupported Unity GraphicsFormat: " + format);
             }
         }
 

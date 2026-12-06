@@ -28,7 +28,7 @@ namespace Renderite.Shared
         public int materialCount;
 
         /// <summary>
-        /// Number of material property blocks that this mesh renderer has. The actual assigments
+        /// Number of material property blocks that this mesh renderer has. The actual assignments
         /// are done through separate buffer as well.
         /// </summary>
         [FieldOffset(12)]

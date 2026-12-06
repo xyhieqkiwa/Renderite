@@ -47,8 +47,8 @@ namespace Renderite.Unity
             {
                 faceMips.Add(UnityEngine.RenderTexture.GetTemporary(desc));
 
-                // IMPORTANT: We actually need a texture for each of the faces, becase well be accessing the
-                // native data trough NativeArray, which does not create a copy of the data.
+                // IMPORTANT: We actually need a texture for each of the faces, because we'll be accessing the
+                // native data through NativeArray, which does not create a copy of the data.
                 for (int f = 0; f < 6; f++)
                 {
                     readMips.Add(new UnityEngine.Texture2D(desc.width, desc.height, desc.graphicsFormat,

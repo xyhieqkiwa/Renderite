@@ -168,7 +168,7 @@ namespace Renderite.Unity
             }
             catch (Exception ex)
             {
-                Debug.LogError($"[{GetHashCode()}] Exception uploading index buffer. MeshBuffer: {buffer.IndexCount}, " +
+                Debug.LogError($"[{GetHashCode()}] Exception uploading index buffer. IndexCount: {buffer.IndexCount}, " +
                     $"Submeshes: {buffer.SubmeshCount}, Mesh: {mesh.indexFormat}.\n" +
                     $"" + string.Join("\n", buffer.Submeshes.Select(s => s.ToString())));
                 throw;

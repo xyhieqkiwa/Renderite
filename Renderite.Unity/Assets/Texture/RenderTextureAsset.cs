@@ -47,7 +47,7 @@ namespace Renderite.Unity
                 return;
             }
 
-            // Do the readback directly into the buffer to avoid unecessary copies
+            // Do the readback directly into the buffer to avoid unnecessary copies
             var buffer = RenderingManager.Instance.SharedMemory.AccessAsNativeArray(task.resultData);
 
             var source = Texture;

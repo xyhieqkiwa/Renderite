@@ -197,7 +197,7 @@ namespace Renderite.Unity
             // Got the port, try connecting
             try
             {
-                Debug.Log($"Connecting to queue {queueName} (capacity: {queueCapacity}");
+                Debug.Log($"Connecting to queue {queueName} (capacity: {queueCapacity})");
 
                 _primaryMessagingManager = new MessagingManager(PackerMemoryPool.Instance);
 
@@ -1143,7 +1143,7 @@ namespace Renderite.Unity
                 if (renderSpace.isActive && !renderSpace.isOverlay)
                 {
                     if (_activeSpace != null)
-                        throw new InvalidOperationException($"Trying to set multiple active render spaces. Exiting active: {_activeSpace}, second active: {space}");
+                        throw new InvalidOperationException($"Trying to set multiple active render spaces. Existing active: {_activeSpace}, second active: {space}");
 
                     _activeSpace = space;
                 }

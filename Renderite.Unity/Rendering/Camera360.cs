@@ -81,7 +81,7 @@ public class Camera360 : MonoBehaviour
         Camera.targetTexture = renderTex;
 
         // TEMPORARY!!! Putting Thread.Sleep because Unity seems to have a bug (since 2018.2.6) which causes a crash due to illegal memory access
-        // Adding the Thread.Sleep(2) seems to greatly reduce the likelyhood of the crash. It also only happens in particular scene.
+        // Adding the Thread.Sleep(2) seems to greatly reduce the likelihood of the crash. It also only happens in particular scene.
 
         Camera.transform.eulerAngles = new Vector3(0, -90, 0);
         Camera.Render();

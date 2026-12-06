@@ -161,14 +161,14 @@ namespace Renderite.Unity
                             instanceChanged = targetPropertyBlock.EnsureInstance();
 
                             if (RenderingManager.IsDebug)
-                                Debug.Log($"Targetting MaterialPropertyBlock: {targetPropertyBlock.AssetId}");
+                                Debug.Log($"Targeting MaterialPropertyBlock: {targetPropertyBlock.AssetId}");
                         }
                         else
                         {
                             targetMaterial = Materials.GetAsset(update.propertyID);
 
                             if (RenderingManager.IsDebug)
-                                Debug.Log($"Targetting Material: {targetMaterial.AssetId}. IsAllocated: {targetMaterial.Material != null}");
+                                Debug.Log($"Targeting Material: {targetMaterial.AssetId}. IsAllocated: {targetMaterial.Material != null}");
                         }
                     }
                     else

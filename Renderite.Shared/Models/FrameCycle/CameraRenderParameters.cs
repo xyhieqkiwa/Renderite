@@ -20,7 +20,7 @@ namespace Renderite.Shared
         public TextureFormat textureFormat = TextureFormat.ARGB32;
 
         /// <summary>
-        /// What projetion to use
+        /// What projection to use
         /// </summary>
         
         public CameraProjection projection = CameraProjection.Perspective;

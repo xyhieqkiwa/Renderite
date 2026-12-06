@@ -539,7 +539,7 @@ namespace Renderite.Shared
         /// <summary>
         /// Is this texture format expensive to compute?
         /// </summary>
-        /// <param name="f">target formate</param>
+        /// <param name="f">target format</param>
         /// <returns><see langword="true"/>, if this format is expensive, <see langword="false"/> otherwise.</returns>
         /// <remarks>We determine manually if a format is "expensive" through observations of its performance during testing.</remarks>
         public static bool IsExpensiveToCompute(this TextureFormat f)

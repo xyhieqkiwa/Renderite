@@ -177,7 +177,7 @@ namespace Renderite.Unity
             }
             catch (Exception ex)
             {
-                UnityEngine.Debug.LogError("Exception in Camera OnPreCull\n" + ex);
+                UnityEngine.Debug.LogError("Exception in Camera OnPostRender\n" + ex);
             }
         }
     }
